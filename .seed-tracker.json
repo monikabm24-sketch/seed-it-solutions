@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
       "lastSolvedAt": "2026-12-24T15:23:30.271Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T13:12:42.787Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-24T15:23:30.271Z"
+  "lastSynced": "2026-12-25T13:12:42.787Z"
 }
