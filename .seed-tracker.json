@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
       "lastSolvedAt": "2026-12-25T13:12:42.787Z"
+    },
+    "Q0.179": {
+      "questionId": "Q0.179",
+      "title": "Frequency of Each Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
+      "lastSolvedAt": "2026-12-25T13:15:19.740Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T13:12:42.787Z"
+  "lastSynced": "2026-12-25T13:15:19.740Z"
 }
