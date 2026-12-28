@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
       "lastSolvedAt": "2026-12-28T15:39:33.680Z"
+    },
+    "Q0.279": {
+      "questionId": "Q0.279",
+      "title": "Check Anagram Strings",
+      "level": 1,
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Strings/Q0.279-check-anagram-strings",
+      "lastSolvedAt": "2026-12-28T15:58:08.539Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T15:39:33.680Z"
+  "lastSynced": "2026-12-28T15:58:08.539Z"
 }
