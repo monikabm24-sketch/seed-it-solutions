@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-18%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-17-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-19%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-18-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 18 solutions
+- **PYTHON**: 19 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-31 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
@@ -36,7 +37,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (18 Problems)</b></summary>
+<summary><b>Level 1 (19 Problems)</b></summary>
 
 - [Q0.56 — Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) `Easy` · python
 - [Q0.59 — Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) `Easy` · python
@@ -55,6 +56,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
 - [Q0.279 — Check Anagram Strings](./Problems/Level-1/Strings/Q0.279-check-anagram-strings) `Beginner` · python
+- [Q0.321 — Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) `Easy` · python
 - [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · python
 
 </details>
